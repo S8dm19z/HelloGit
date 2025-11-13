@@ -12,6 +12,8 @@ namespace HelloGitApp
         {
             Console.WriteLine("tn nom ?");
             string name = Console.ReadLine();
+
+            Console.WriteLine("13.11.25");
         }
     }
 }
