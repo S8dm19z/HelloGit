@@ -10,7 +10,8 @@ namespace HelloGitApp
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello Git !");
+            Console.WriteLine("tn nom ?");
+            string name = Console.ReadLine();
         }
     }
 }
